@@ -27,3 +27,39 @@ p {
     font-size: 18px;
     line-height: 1.7;
 }
+#home {
+    margin-top: 120px;
+    max-width: 750px;
+}
+
+#home h1 {
+    font-size: 65px;
+    margin: 15px 0;
+    letter-spacing: -2px;
+}
+
+#home h2 {
+    font-size: 28px;
+    color: #a78bfa;
+}
+
+#home p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
