@@ -187,7 +187,37 @@ nav a:hover {
     }
 }
 
-
-nav a:hover {
-    color: #ffffff;
+/* Skills Section */
+#skills {
+    padding: 80px 0;
+    max-width: 850px;
+    scroll-margin-top: 40px;
 }
+
+#skills h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-container span {
+    background: #1b1b24;
+    color: #a78bfa;
+    border: 1px solid #302b40;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.skills-container span:hover {
+    background: #302448;
+    transform: translateY(-3px);
+}
+
+
